@@ -1,0 +1,51 @@
+HyperText Transfer Protocol Secure - HTTPS
+
+HTTPS stands for HyperText Transfer Protocol Secure. It is an extension of HTTP that uses Transport Layer Security (TLS) to secure communication between a web browser and a web server.
+
+HTTPS encrypts data transmitted between the browser and the server.
+It provides authentication and data integrity to help protect communication from eavesdropping and tampering.
+
+
+How HTTPS Works
+HTTPS establishes secure communication between a web browser and a web server using HTTP over Transport Layer Security (TLS).
+
+
+HTTPS communication: HTTPS uses HTTP over a TLS connection to provide secure communication between a client and a server.
+TLS handshake: During the TLS handshake, the client and server negotiate security parameters and establish shared encryption keys.
+Digital certificate: The server presents a digital certificate to help the client verify its identity.
+Secure data transfer: After the handshake, TLS protects HTTP data using encryption and integrity checks.
+
+Need for HTTPS
+HTTPS is important because it keeps the information on websites safe from being easily viewed or stolen by anyone who might be spying on the network.
+
+When a website uses regular HTTP, data is sent in small chunks called packets that can easily be intercepted using free software.
+This makes communication, especially over public Wi-Fi, very vulnerable to attacks.
+HTTPS encrypts the data, so even if someone manages to intercept the packets, they will appear as random, unreadable characters.
+
+Example:
+
+Before encryption: "This is a string of text that is completely readable"
+After encryption: "ITM0IRyiEhVpa6VnKyExMiEgNveroyWBPlgGyfkflYjDaaFf/Kn3bo3OfghBPDWo6AfSHlNtL8N7ITEwIXc1gU5X73xMsJormzzXlwOyrCs+9XCPk63Y+z0="
+
+Secure Sockets Layer (SSL) and TLS
+SSL was an earlier security protocol developed to protect communication between clients and servers. It has been deprecated because of security vulnerabilities, and Transport Layer Security (TLS) replaced it. HTTPS is HTTP carried over TLS.
+
+The TLS layer has two roles:
+
+Ensuring that the browser communicates with the required server directly.
+Ensuring that only the communicating systems have access to the messages they exchange.
+
+Encryption in HTTPS
+HTTPS uses both asymmetric and symmetric cryptography to secure communication. Asymmetric cryptography authenticates the server and establishes shared keys, while symmetric encryption protects the data exchanged between the client and server.
+
+During transit between the browser and the web server, HTTPS protects the data from being accessed and altered by hackers.
+Asymmetric cryptography uses a public key infrastructure to secure the communication link.
+
+
+Keys for Encryption
+Private Key: A secret key maintained by the server. It is used in cryptographic operations such as proving the server's identity during the TLS handshake.
+Public Key: A key included in the server's digital certificate. It is used to verify digital signatures or perform other supported cryptographic operations.
+Algorithms Used
+RSA: An asymmetric algorithm used to authenticate the server through digital signatures. In older TLS versions it was also used to exchange keys.
+AES: A symmetric algorithm used to encrypt the actual traffic between the client and server.
+SHA-256: A hashing algorithm used for data integrity in digital signatures and certificates. It is not used to encrypt the actual traffic.
